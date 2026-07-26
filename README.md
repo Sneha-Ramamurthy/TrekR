@@ -1,16 +1,127 @@
-# React + Vite
+# 🌲 TrekR
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TrekR is a modern React-based trekking exploration platform that allows users to discover, explore, and plan trekking adventures through an intuitive and nature-inspired interface. The application provides an engaging experience with trek browsing, filtering, authentication pages, and detailed trek information, all wrapped in a responsive and visually appealing design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🏔️ Browse trekking destinations
+- 🔍 Search and filter treks
+- 📍 View trek details
+- ❤️ Mark favourite treks
+- 👤 Login & Signup interface
+- 🌿 Nature-inspired responsive UI
+- ⚡ Fast performance with React and Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+
+---
+
+## 📂 Project Structure
+
+```
+TrekR/
+│── public/
+│── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or later)
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sneha-Ramamurthy/TrekR.git
+```
+
+Navigate to the project:
+
+```bash
+cd TrekR
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🌐 Deployment
+
+This project is ready to be deployed on **Vercel**.
+
+Build the project:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+## 🔮 Future Enhancements
+
+- User authentication backend
+- Database integration
+- Trek booking system
+- Interactive maps
+- Weather information
+- User reviews and ratings
+- Dark/Light theme toggle
+
+---
+
+## 👩‍💻 Authors
+
+**Sneha Ramamurthy**
+
+GitHub: https://github.com/Sneha-Ramamurthy
+
+**Mrunmayee Raje**
+
+GitHub: https://github.com/mrunmayee616
+
+---
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
