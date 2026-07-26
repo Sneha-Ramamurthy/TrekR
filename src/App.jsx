@@ -937,6 +937,7 @@ const styles = `
   padding: 2.5rem 0 3rem; border-bottom: 1px solid var(--pine-800);
   display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items: center;
 }
+.hero-text { min-width: 0; }
 .eyebrow { font-family: var(--font-mono); font-size: 0.78rem; color: var(--moss); text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 0.6rem; }
 .hero h1 { font-family: var(--font-display); font-size: 2.6rem; line-height: 1.15; margin: 0 0 1rem; }
 .hero h1 em { font-style: normal; color: var(--ochre); }
@@ -945,6 +946,7 @@ const styles = `
 .hero-stats { display: flex; gap: 0.9rem; flex-wrap: wrap; }
 .trail-line { width: 100%; height: auto; overflow: visible; }
 .trail-path { stroke-dasharray: 620; stroke-dashoffset: 620; animation: draw-trail 1.8s ease-out forwards; }
+.trail-dot { filter: drop-shadow(0 0 4px var(--ochre)); }
 @keyframes draw-trail { to { stroke-dashoffset: 0; } }
 @media (max-width: 800px) {
   .hero { grid-template-columns: 1fr; }
@@ -993,12 +995,23 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 /* Trek cards */
 .trek-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.1rem; }
 .trek-card {
-  text-align: left; background: var(--pine-900); border: 1px solid var(--pine-800); border-radius: 12px;
-  padding: 1.2rem; cursor: pointer; display: flex; flex-direction: column; gap: 0.5rem;
+  position: relative; background: var(--pine-900); border: 1px solid var(--pine-800); border-radius: 12px;
   transition: transform 0.15s, border-color 0.15s; color: var(--paper); font-family: var(--font-body);
 }
 .trek-card:hover { transform: translateY(-3px); border-color: var(--moss); }
-.card-top { display: flex; justify-content: space-between; align-items: center; }
+.trek-card-body {
+  all: unset; box-sizing: border-box; display: flex; flex-direction: column; gap: 0.5rem;
+  width: 100%; text-align: left; cursor: pointer; padding: 1.2rem;
+}
+.fav-btn {
+  position: absolute; top: 0.7rem; right: 0.7rem; z-index: 2; width: 30px; height: 30px;
+  display: flex; align-items: center; justify-content: center; border-radius: 50%;
+  background: rgba(15, 27, 20, 0.55); border: 1px solid var(--pine-800); color: var(--paper-dim);
+  font-size: 1rem; line-height: 1; cursor: pointer; transition: color 0.15s, border-color 0.15s, transform 0.15s;
+}
+.fav-btn:hover { transform: scale(1.08); color: var(--paper); }
+.fav-btn.active { color: var(--rust); border-color: var(--rust); }
+.card-top { display: flex; justify-content: space-between; align-items: center; padding-right: 1.6rem; }
 .card-elev { font-family: var(--font-mono); font-size: 0.75rem; color: var(--paper-dim); }
 .trek-card h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 0.1rem 0 0; }
 .card-region { font-size: 0.8rem; color: var(--moss); margin: 0; }
