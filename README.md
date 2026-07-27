@@ -85,7 +85,7 @@ http://localhost:5173
 
 ## 🌐 Deployment
 
-This project is ready to be deployed on **Vercel**.
+This project is  to be deployed on **Vercel**.
 
 Build the project:
 
